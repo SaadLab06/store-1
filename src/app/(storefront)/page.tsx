@@ -1,3 +1,4 @@
+// This serves as the root "/" page. Do NOT create src/app/page.tsx or it will shadow this route.
 import Link from "next/link";
 import type { Metadata } from "next";
 import { TrustBar } from "@/components/trust-bar";
